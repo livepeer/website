@@ -1,7 +1,7 @@
 ---
 name: Daydream
 url: https://daydream.live
-description: Live sample generation for your DAW — create original, royalty-free samples in real time from your own audio.
+description: Music and sound effects from a description, and a score for your video, with stems and cleared for commercial use.
 categories:
   - Music
   - Generative
@@ -10,9 +10,9 @@ logo: daydream.svg
 order: 1
 madeBy: Livepeer Inc
 twitter: https://x.com/DaydreamLiveAI
-github: https://github.com/daydreamlive/scope
+github: https://github.com/daydreamlive/DEMON
 contact: hello@daydream.live
-docs: https://docs.daydream.live/
+docs: https://gen.daydream.live/docs
 support: https://discord.com/invite/mnfGR4Fjhp
 terms: https://daydream.live/terms
 privacy: https://daydream.live/privacy-policy
@@ -20,23 +20,28 @@ privacy: https://daydream.live/privacy-policy
 
 ## Overview
 
-Daydream generates original audio samples in real time, from sound you already have. Feed **DreamSampler** a riff, a vocal, or a field recording and it produces new royalty-free material with synth-style control — chop it, perform it, and drop it into a track without touching a sample library or clearing rights.
+Daydream makes music and sound effects from a description, and scores your video. Describe a song in [Daydream Studio](https://daydream.live) and it plays in seconds as five parts (drums, bass, guitar, keys, other) that you change by chatting: "make the drums looser", "slower and darker". Add a video up to a minute long and it comes back with its music, its sound effects or both. Every song is instrumental, up to two minutes or a seamless loop, and royalty-free for commercial use on every plan, the free one included.
 
-The distinction it draws is against batch-mode tools: rather than writing a prompt and waiting for a render, you move a control and hear the result in roughly 81ms. The model responds to a performance instead of replacing it.
+It costs nothing to start: 5 free songs your first week, then 2 every week, then 5¢ a song in credit packs from $3 for 60. Your first video is free, then 30 credits for music or sound effects, or 35 for both.
 
-## What you can build
+## What you can make
 
-- **Original samples and stems** — generate new material from your own audio rather than splitting what is already there
-- **Performed, not prompted** — map the model's latent space to faders, knobs, and MIDI hardware, with control propagating at 25Hz
-- **Sessions inside a DAW** — a native VST3 plugin automates generation curves from standard envelope lanes and macro knobs
-- **Agentic and generative workflows** — an MCP server and API expose every parameter for programmatic control
+- **Songs with stems:** the mix as an MP3 and a WAV, and five lossless stems that add up to it exactly. Redo one stem and the other four stay as they are.
+- **Sound effects:** describe a sound with no music in it ("heavy rain on a tin roof") and get one stereo take up to 30 seconds.
+- **A score for a video:** send an MP4, MOV or WebM up to a minute and 200 MB, and get the audio back, plus the video with it on.
+- **Samples from your own audio:** DreamSampler, a VST3 plugin, makes new royalty-free material from a riff, a vocal or a field recording, with the controls on faders, knobs and MIDI hardware, and responds in about 81 ms.
+
+## Where it works
+
+- **[The music generator](https://gen.daydream.live):** in the browser, no install or GPU.
+- **[An HTTP API](https://gen.daydream.live/docs):** POST a description, poll, download the MP3, WAV and stems. 5¢ a song, or $0.05 in USDC over HTTP 402 with no account.
+- **An MCP server** at `https://gen.daydream.live/mcp` for Claude, Claude Code, Codex and Cursor, and the Daydream app in ChatGPT.
 
 ## Developer surface
 
-- **DEMON** — the diffusion-native audio engine behind every Daydream instrument, open source and self-hostable, with sub-100ms parameter latency on a single consumer GPU
-- **Supported models** — ACE-Step v1.5 (2B turbo and 5B XL turbo) today, with Stable Audio 3.0 and Magenta RT2 announced
-- **Runs anywhere** — a browser app needing no install or GPU, a VST3 plugin, and a TouchDesigner operator, all on hosted infrastructure
-- **Scope** — Daydream's real-time video project, also open source, for running generation from any source locally or in the cloud
+- **DEMON:** the diffusion-native audio engine behind every Daydream instrument, open source and self-hostable, with sub-100ms parameter latency on a single consumer GPU
+- **Supported models:** ACE-Step v1.5 (2B turbo and 5B XL turbo) today, with Stable Audio 3.0 and Magenta RT2 announced
+- **A TouchDesigner operator** alongside the browser app, the VST3 plugin, the API and the MCP server, all on hosted infrastructure
 
 ## Powered by Livepeer
 
