@@ -31,7 +31,7 @@ On the supply side, staking participation remained above the 50% target througho
 
 ![Staking participation rate Q1 2026](/images/blog/q1-2026-messari/staking.png)
 
-Q1 also showed the ecosystem moving from raw infrastructure toward application-ready workflows. Real-time video engine [Daydream](https://x.com/DaydreamLiveAI) ran a multi-week AI Video Program with creative technologists building generative AI experiences for live streams. Network operators integrated bring-your-own-container (BYOC) capabilities to support custom AI pipelines. Embody and related agent-avatar work moved closer to production paths, connecting speech, prompts, and model outputs into responsive characters.
+Q1 also showed the ecosystem moving from raw infrastructure toward application-ready workflows. A multi-week AI Video Program brought together creative technologists building generative AI experiences for live streams. Network operators integrated bring-your-own-container (BYOC) capabilities to support custom AI pipelines. Embody and related agent-avatar work moved closer to production paths, connecting speech, prompts, and model outputs into responsive characters.
 
 With Q1 as Livepeer's strongest quarter on record, the Foundation's priority is to carry the momentum forward. We're shortening the path for independent developers to put their first inference job on the open network, and expanding the number of builders bringing real-time AI video applications to market.
 
