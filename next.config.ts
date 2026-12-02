@@ -174,6 +174,13 @@ const nextConfig: NextConfig = {
           permanent: true,
         },
       ]),
+      // Retired posts about Daydream: Daydream makes music now, so its old
+      // real-time video posts send readers to its ecosystem entry instead.
+      ...["", "/blog"].map((prefix) => ({
+        source: `${prefix}/daydream-live-a-glimpse-into-the-future-of-realtime-ai-video-on-livepeer`,
+        destination: "/ecosystem/daydream",
+        permanent: true,
+      })),
       // Deprecated pages — old marketing/campaign routes, redirect to home
       // to avoid 404s from existing links and search engine indexes
       ...[
