@@ -484,7 +484,7 @@ export default function PrimerContent({ stats }: { stats: ProtocolStats }) {
               <Text28>Demand: Solutions</Text28>
               <Text18>
                 Solutions are the products and businesses built on the protocol
-                &mdash; Daydream for AI music, Frameworks for live
+                &mdash; Daydream for music, Frameworks for live
                 streaming, Embody for AI avatars, and more. They package network
                 capabilities into experiences their audiences use and pay for.
               </Text18>
@@ -714,7 +714,7 @@ export default function PrimerContent({ stats }: { stats: ProtocolStats }) {
             <TextBlock maxW="700px">
               <Text18>
                 Four solutions are shipping on Livepeer today: Daydream for
-                AI music, Frameworks for live streaming, Embody for AI
+                music, Frameworks for live streaming, Embody for AI
                 avatars, and a growing set of emerging projects. The network is
                 open to builders, GPU operators, and anyone who wants to
                 participate.
