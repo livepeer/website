@@ -35,7 +35,7 @@ One of the most important contributions came a Venezuelan 3D artist artist who a
 
 ![](/images/blog/ai-x-open-media-forum/franco.jpg)
 
-_Argentine Daydream ambassador Franco presents his work_
+_Argentine creative technologist Franco presents his work_
 
 "My code is my personal language, shaped by the places I come from," they explained. "I photograph the decadence of Venezuela and turn it into something romantic. AI can remix it, but it cannot replace where I'm from."
 

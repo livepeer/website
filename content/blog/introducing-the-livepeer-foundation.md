@@ -17,7 +17,7 @@ The Foundation's mission continues the Livepeer project's original vision: to bu
 
 ### How we got here:
 
-Over the past seven years, Livepeer has evolved from a pioneering decentralized protocol into one of the most actively used networks in the DePIN category. Livepeer Inc. led the early development of the core infrastructure, launched a production-grade livestream transcoding network, and helped establish a global base of node operators. Today, Inc. is focused on unlocking demand, especially around real-time video AI, through initiatives like Daydream and other application-facing efforts.
+Over the past seven years, Livepeer has evolved from a pioneering decentralized protocol into one of the most actively used networks in the DePIN category. Livepeer Inc. led the early development of the core infrastructure, launched a production-grade livestream transcoding network, and helped establish a global base of node operators. Today, Inc. is focused on unlocking demand, especially around real-time video AI, through application-facing initiatives.
 
 Meanwhile, a broader ecosystem of contributors has emerged. The Community Fund, governed by orchestrators, has enabled the rise of independent Special Purpose Entities (SPEs), which are now delivering upgrades, tooling, and research across the stack. This growth has increased the pace of innovation, but also the complexity of coordination. The [Cascade proposal,](https://mirror.xyz/livepeer.eth/bCruUtv0PJWWlFxfbCMATGM_h15hUncwvyFW1A3z7Ag) introduced in 2024, surfaced a clear opportunity: to focus the ecosystem around real-time AI video pipelines, and to organize the network's efforts with greater clarity and shared direction.
 
